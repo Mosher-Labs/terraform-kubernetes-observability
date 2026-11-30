@@ -13,14 +13,14 @@ permissions: read-all
 
 jobs:
   terraform:
-    uses: "Mosher-Labs/.github/.github/workflows/terraform-module.yml@079c12894bb1f077a29108c693dc8a1226ed160e"  # v0.12.4
+    uses: "Mosher-Labs/.github/.github/workflows/terraform-module.yml@bdc1879e7d7ac314bea2f200f0cff7aa46290076"  # v0.13.0
     permissions:
       contents: read
     with:
       # The oldest version the module supports (required_version) and the
       # newest we use. The tests mock the Grafana provider, so they need no
       # Grafana and no credentials.
-      terraform_versions: '["1.15.8", "1.16.4"]'
+      terraform_versions: '["1.15.8", "1.17.2"]'
       # modules/datadog needs the Datadog provider, which the root doesn't
       # require, so its tests run from its own directory, with the provider
       # mocked.
