@@ -34,7 +34,7 @@ repos:
         name: terraform fmt
         language: docker_image
         files: \.(tf|tftest\.hcl)$
-        entry: docker.io/hashicorp/terraform:1.17.2@sha256:6e9c1e647c31a960dc9b59e13272f9111d90010c10b717f77ffb324767660475 fmt
+        entry: docker.io/hashicorp/terraform:1.17.3@sha256:6d6999dfef9c3b8c2e2b34bd13cd8c5f856b17565933d505c62add4893891a0f fmt
       - id: tflint
         name: tflint
         language: docker_image
