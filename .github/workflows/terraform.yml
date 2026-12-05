@@ -20,7 +20,7 @@ jobs:
       # The oldest version the module supports (required_version) and the
       # newest we use. The tests mock the Grafana provider, so they need no
       # Grafana and no credentials.
-      terraform_versions: '["1.15.8", "1.17.2"]'
+      terraform_versions: '["1.15.8", "1.17.3"]'
       # modules/datadog needs the Datadog provider, which the root doesn't
       # require, so its tests run from its own directory, with the provider
       # mocked.
