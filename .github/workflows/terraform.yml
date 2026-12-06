@@ -13,7 +13,7 @@ permissions: read-all
 
 jobs:
   terraform:
-    uses: "Mosher-Labs/.github/.github/workflows/terraform-module.yml@bdc1879e7d7ac314bea2f200f0cff7aa46290076"  # v0.13.0
+    uses: "Mosher-Labs/.github/.github/workflows/terraform-module.yml@3779e7c4a9648925be521ff6c3d298b507972c85"  # v0.13.1
     permissions:
       contents: read
     with:
